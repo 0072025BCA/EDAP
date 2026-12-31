@@ -1,0 +1,10 @@
+import numpy as np
+marks = np.array([85, 90, 78, 92, 88 ,76 ,95, 89, 84, 91])
+avarage_marks = np.mean(marks)  
+print("Average marks:", avarage_marks)
+total_marks = np.sum(marks)
+print("Total marks:", total_marks)
+highest_marks = np.max(marks)
+print("Highest marks:", highest_marks)
+lowest_marks = np.min(marks)
+print("Lowest marks:", lowest_marks)
